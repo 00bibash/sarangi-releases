@@ -68,7 +68,7 @@ and it isn't affiliated with YouTube or Google.
 
 ### Everywhere you listen
 - **Android Auto:** browse Recent, Liked, Playlists and Downloads in the car, search, or say
-  *"Hey Google, play (song) on Sarangi"*.
+  *"Hey Google, play (song) on Sarangi"*. Needs a one-time switch, see [Android Auto](#android-auto).
 - **Bluetooth and headphones:** press play on your car or headset and it picks up your recent music. Unplugging
   headphones pauses.
 - **Home screen widget** with the cover, a moving wave you can tap to jump, and shuffle, previous, play/pause,
@@ -94,6 +94,22 @@ and it isn't affiliated with YouTube or Google.
    (or **Scan app** if you prefer; either is fine).
 
 Needs Android 8.0 or newer.
+
+## Android Auto
+
+Android Auto only shows apps from the Play Store, so Sarangi won't appear in the car until you turn on one
+switch. You only do this once per phone.
+
+1. Open the **Android Auto** settings on your phone. On most phones it's in **Settings → Connected devices →
+   Connection preferences → Android Auto** (or search Settings for "Android Auto").
+2. Scroll to the bottom and tap **Version** about 10 times, until it asks to allow developer settings. Tap **OK**.
+3. Tap **⋮** (top right) → **Developer settings**.
+4. Scroll down and switch on **Unknown sources**. Leave the other developer settings alone.
+5. Unplug the phone from the car and plug it back in (or reconnect wirelessly). Sarangi now shows in the
+   car's app list.
+
+If Sarangi disappears from the car later, an Android Auto update may have switched **Unknown sources** off again.
+Repeat steps 3 and 4.
 
 ## Updates
 
